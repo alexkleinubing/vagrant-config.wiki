@@ -41,8 +41,7 @@ Access this with `cd <your-directory>` and delete the VM directory with `rm -Rf 
 ## stdin
 
 ##### Error
-`==> default: stdin: is not a tty` or   
-`==> default: dpkg-preconfigure: unable to re-open stdin: No such file or directory`
+`stdin: is not a tty warning`
 
 ##### Solution
 Enable the line on Vagrantfile, removing the `#` character:   
