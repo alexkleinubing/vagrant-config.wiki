@@ -24,6 +24,10 @@ Run `vagrant global-status` to see all enviroments, and `vagrant destroy <id>` t
 
 _or_
 
+Open your Virtual Box and remove the Virtual Machine with same name.
+
+_or_
+
 Change the name of your virtual machine in Vagrantfile file:
 ```
 	config.vm.provider "virtualbox" do |machine|
