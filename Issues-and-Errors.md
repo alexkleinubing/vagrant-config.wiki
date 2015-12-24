@@ -10,6 +10,8 @@ message which should contain instructions on how to fix this error.
 ##### Solution
 Run `sudo /etc/init.d/vboxdrv setup`
 
+After VirtualBox 5.0.10, the kernel recompilation is done with the command `sudo /sbin/rcvboxdrv setup`
+
 ## Name already exists
 
 ##### Error
