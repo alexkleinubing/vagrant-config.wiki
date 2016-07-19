@@ -52,3 +52,24 @@ Access this with `cd <your-directory>` and delete the VM directory with `rm -Rf 
 ##### Solution
 Enable the line on Vagrantfile, removing the `#` character:   
 `# config.ssh.shell = "bash -c 'BASH_ENV=/etc/profile exec bash'"`
+
+## Shared Folders dont mount
+
+##### Error
+```
+Vagrant was unable to mount VirtualBox shared folders. This is usually
+because the filesystem "vboxsf" is not available. This filesystem is
+made available via the VirtualBox Guest Additions and kernel module.
+Please verify that these guest additions are properly installed in the
+guest. This is not a bug in Vagrant and is usually caused by a faulty
+Vagrant box. For context, the command attemped was:
+set -e
+mount -t vboxsf -o uid=`id -u vagrant`,gid=`getent group vagrant | cut -d: -f3` vagrant /vagrant
+mount -t vboxsf -o uid=`id -u vagrant`,gid=`id -g vagrant` vagrant /vagrant
+The error output from the command was:
+mount: failed to parse mount options: No such file or directory
+```
+
+##### Solution
+
+[This issue](https://github.com/mitchellh/vagrant/issues/3341#issuecomment-39015570)
